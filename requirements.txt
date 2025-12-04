@@ -1,0 +1,9 @@
+pydantic
+langchain
+python-dotenv
+langchain-core
+langchain_core
+langchain_community
+langchain_community
+langchain_ollama
+streamlit
